@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventSphere — Futuristic Events Platform</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="nav" role="banner">
+        <div class="nav-container">
+            <div class="brand">
+                <div class="logo">ES</div>
+                <span>EventSphere</span>
+            </div>
+            
+            <nav class="nav-menu" aria-label="Main navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <div class="search-container">
+                    <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <input type="text" class="search-input" placeholder="Search events..." aria-label="Search events">
+                </div>
+                <button class="btn btn-primary">Get Started</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-glow hero-glow-1"></div>
+            <div class="hero-glow hero-glow-2"></div>
+            <div class="hero-glow hero-glow-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Discover the Future</span>
+                    <span class="title-line">of Events</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Immerse yourself in cutting-edge technology conferences, 
+                    innovative workshops, and revolutionary networking experiences. 
+                    The future of event discovery starts here.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-large">Explore Events</button>
+                    <button class="btn btn-secondary btn-large">Learn More</button>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="floating-elements">
+                    <div class="floating-element element-1"></div>
+                    <div class="floating-element element-2"></div>
+                    <div class="floating-element element-3"></div>
+                </div>
+                <div class="hero-illustration">
+                    <div class="geometric-shape shape-1"></div>
+                    <div class="geometric-shape shape-2"></div>
+                    <div class="geometric-shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number">8+</div>
+                <div class="stat-label">Events Hosted</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2+</div>
+                <div class="stat-label">Upcoming Events</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">7</div>
+                <div class="stat-label">Categories</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">15K+</div>
+                <div class="stat-label">Total Attendees</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Discover the most innovative and exciting events happening around the world</p>
+            </div>
+            
+            <div class="events-grid" id="eventsGrid">
+                <!-- Events will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About EventSphere</h2>
+                    <p class="about-description">
+                        We're revolutionizing the way people discover and experience events. 
+                        Our platform combines cutting-edge technology with intuitive design 
+                        to create seamless event experiences that inspire and connect.
+                    </p>
+                    <div class="features">
+                        <div class="feature">
+                            <div class="feature-icon">🚀</div>
+                            <h3>Innovation First</h3>
+                            <p>Always at the forefront of event technology</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🌟</div>
+                            <h3>Premium Experience</h3>
+                            <p>Curated events that exceed expectations</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🔗</div>
+                            <h3>Global Network</h3>
+                            <p>Connect with innovators worldwide</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-graphic"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Ready to host your next event? Let's make it extraordinary.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Full Name</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+                            <label for="email" class="form-label">Email Address</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="eventType" name="eventType" class="form-input" required>
+                                <option value="">Select Event Type</option>
+                                <option value="conference">Conference</option>
+                                <option value="workshop">Workshop</option>
+                                <option value="networking">Networking</option>
+                                <option value="seminar">Seminar</option>
+                                <option value="exhibition">Exhibition</option>
+                                <option value="concert">Concert</option>
+                                <option value="sports">Sports Event</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <label for="eventType" class="form-label">Event Type</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-input" rows="5" placeholder=" " required></textarea>
+                            <label for="message" class="form-label">Tell us about your event</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3>Contact Information</h3>
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div>
+                                <strong>Email</strong>
+                                <p>hello@eventsphere.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📱</div>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <strong>Office</strong>
+                                <p>San Francisco, CA</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">⏰</div>
+                            <div>
+                                <strong>Business Hours</strong>
+                                <p>Mon-Fri: 9AM-6PM PST</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>Quick Contact</h3>
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <div class="contact-method-icon">💬</div>
+                                <span class="contact-method-text">Live Chat</span>
+                            </div>
+                            <div class="contact-method">
+                                <div class="contact-method-icon">📞</div>
+                                <span class="contact-method-text">Call Now</span>
+                            </div>
+                            <div class="contact-method">
+                                <div class="contact-method-icon">📱</div>
+                                <span class="contact-method-text">WhatsApp</span>
+                            </div>
+                            <div class="contact-method">
+                                <div class="contact-method-icon">📧</div>
+                                <span class="contact-method-text">Email</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">ES</div>
+                    <span>EventSphere</span>
+                </div>
+                <p class="footer-tagline">The future of event discovery</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-section">
+                    <h4>Platform</h4>
+                    <a href="#events">Events</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">API Docs</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 EventSphere. All rights reserved.</p>
+            <p>Built with ✨ — Internship Pakistan Week #04</p>
+        </div>
+    </footer>
+
+    <!-- Event Modal -->
+    <div class="modal" id="eventModal" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">×</button>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="modal-image" id="modalImage"></div>
+                    <div class="modal-badge">Featured Event</div>
+                </div>
+                <div class="modal-body">
+                    <h2 class="modal-title" id="modalTitle">Event Title</h2>
+                    <div class="modal-meta" id="modalMeta">Date • Time • Location</div>
+                    <p class="modal-description" id="modalDescription">Event description will appear here...</p>
+                    
+                    <div class="modal-actions">
+                        <button class="btn btn-primary">RSVP Now</button>
+                        <button class="btn btn-secondary">Add to Calendar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
