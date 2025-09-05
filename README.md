@@ -1,3 +1,13 @@
+<img width="1358" height="630" alt="image" src="https://github.com/user-attachments/assets/3c10f609-3666-406b-82f3-b3da70a1e1a8" />
+<img width="1365" height="389" alt="image" src="https://github.com/user-attachments/assets/011876fd-9de9-4a90-b5c2-7bcada49ed7f" />
+<img width="814" height="502" alt="image" src="https://github.com/user-attachments/assets/74ab937a-8a98-439e-be67-f431c0cf7f03" />
+<img width="478" height="538" alt="image" src="https://github.com/user-attachments/assets/965af189-8bf7-446c-b46c-4384a20b46dd" />
+<img width="644" height="565" alt="image" src="https://github.com/user-attachments/assets/ff6e9ba1-da0a-4819-81c1-844002d379f5" />
+
+
+
+
+
 # 🚀 EventSphere - Futuristic Events Platform
 
 A modern, responsive events website built with cutting-edge design principles including glassmorphism, neumorphism accents, and neon gradients. Built with vanilla HTML, CSS, and JavaScript for optimal performance and maintainability.
